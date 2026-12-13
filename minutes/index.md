@@ -6,9 +6,9 @@ This public archive documents the Community Group's meetings, discussions, decis
 
 ## 2026
 
-| Date | Meeting | Minutes |
-| --- | --- | --- |
-| 10 December 2026 | Kick-off meeting | [Meeting minutes](2026-12-10-kickoff.md) |
+| No | Date | Meeting | Minutes |
+| --- | --- | --- | --- |
+| #1 | 10 December 2026 | Kick-off meeting | [Meeting minutes](2026-12-10-kickoff.md) |
 
 ## Recurring meetings
 
