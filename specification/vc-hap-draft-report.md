@@ -235,4 +235,4 @@ Candidate normative references and informative sources; final normative status a
 
 ## Acknowledgements
 
-This initial draft draws on the charter and the kick-off discussion, including input on Pub-EAAs, holder binding, cryptographic profiling, semantic richness, protocol independence and the two initial use cases. Contributions and editorial changes are subject to the applicable W3C Community Group agreements.
+This initial draft draws on the charter and the kick-off discussion, including input on Pub-EAAs, holder binding, cryptographic profiling, semantic richness, protocol independence and the two initial use cases. Contributions and editorial changes are subject to the applicable W3C Community Group agreements. 
